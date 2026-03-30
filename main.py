@@ -8,17 +8,10 @@ from pymodbus.client import ModbusSerialClient
 from influxdb import InfluxDBClient
 
 # --- 1. KONFIGURASI HIVEMQ CLOUD ---
-MQTT_BROKER = "43fb5c6796dd440693f33baa44223b55.s1.eu.hivemq.cloud"
-MQTT_PORT = 8883
-MQTT_USER = "arthur"
-MQTT_PASS = "Arthur1234"
-CLIENT_ID = "Gusalit_RaspberryPi_IoT"
+
 
 # --- 2. KONFIGURASI MODBUS & INFLUX ---
-SERIAL_PORT = '/dev/ttyUSB0'
-BAUDRATE = 9600
-INFLUX_HOST = '127.0.0.1'
-INFLUX_DB = 'sensor_db'
+
 
 # --- 3. INISIALISASI CLIENTS ---
 # InfluxDB
